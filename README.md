@@ -36,8 +36,8 @@ A Python-based application for retrieving, analyzing, and visualizing live aircr
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd WorldWide_Tracker
+git clone https://github.com/AxAd77/WorldWideTracker.git
+cd WorldWideTracker
 ```
 
 Create a virtual environment:
